@@ -1,0 +1,54 @@
+{
+  "appName": {
+    "message": "Auto Image Search",
+    "description": "Application name"
+  },
+  "appDescription": {
+    "message": "Search images from selected text",
+    "description": "Application description"
+  },
+  "contextMenuTitle": {
+    "message": "Search images for '%s'",
+    "description": "Context menu title"
+  },
+  "popupTitle": {
+    "message": "Auto Image Search",
+    "description": "Popup title"
+  },
+  "keywordLabel": {
+    "message": "Additional Keyword:",
+    "description": "Label for keyword field"
+  },
+  "keywordPlaceholder": {
+    "message": "gameplay",
+    "description": "Placeholder for keyword field"
+  },
+  "keywordExample": {
+    "message": "Example: \"Zelda\" + \"gameplay\" = \"Zelda gameplay\"",
+    "description": "Keyword usage example"
+  },
+  "languageLabel": {
+    "message": "Language:",
+    "description": "Label for language dropdown"
+  },
+  "vietnamese": {
+    "message": "Tiếng Việt",
+    "description": "Vietnamese option"
+  },
+  "english": {
+    "message": "English",
+    "description": "English option"
+  },
+  "saveButton": {
+    "message": "Save Settings",
+    "description": "Save settings button"
+  },
+  "usageInfo": {
+    "message": "<strong>How to use:</strong><br>1. Select text on webpage<br>2. Search icon will appear (bottom right)<br>3. Click icon to open search result popup",
+    "description": "Usage instructions"
+  },
+  "settingsSaved": {
+    "message": "Settings saved successfully!",
+    "description": "Settings saved notification"
+  }
+} 

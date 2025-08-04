@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Image Search",
+  "version": "1.0",
+  "description": "Tìm kiếm hình ảnh từ văn bản được chọn",
+  "default_locale": "vi",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "windows",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://serpapi.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Auto Image Search",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+} 

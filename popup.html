@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Auto Image Search</title>
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      margin: 0;
+    }
+    
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 20px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    h1 {
+      margin: 0 0 20px 0;
+      font-size: 18px;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .form-group {
+      margin-bottom: 15px;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+      font-size: 14px;
+    }
+    
+    input[type="text"], select {
+      width: 100%;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #333;
+      font-size: 14px;
+      box-sizing: border-box;
+      transition: all 0.3s ease;
+    }
+    
+    input[type="text"]:focus, select:focus {
+      outline: none;
+      background: white;
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+    }
+    
+    .btn {
+      width: 100%;
+      padding: 10px;
+      background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+    
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    
+    .btn:active {
+      transform: translateY(0);
+    }
+    
+    .info {
+      margin-top: 15px;
+      padding: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    
+    .example {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 8px;
+      border-radius: 4px;
+      margin-top: 5px;
+      font-family: monospace;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 data-i18n="title">Auto Image Search</h1>
+    
+    <div class="form-group">
+      <label for="keyword" data-i18n="keyword_label">Từ khóa đệm:</label>
+      <input type="text" id="keyword" placeholder="gameplay" data-i18n-placeholder="keyword_placeholder">
+      <div class="example" data-i18n="keyword_example">Ví dụ: "Zelda" + "gameplay" = "Zelda gameplay"</div>
+    </div>
+    
+    <div class="form-group">
+      <label for="language" data-i18n="language_label">Ngôn ngữ:</label>
+      <select id="language">
+        <option value="vi" data-i18n="vietnamese">Tiếng Việt</option>
+        <option value="en" data-i18n="english">English</option>
+      </select>
+    </div>
+    
+    <button class="btn" id="saveBtn" data-i18n="save_button">Lưu cấu hình</button>
+    
+         <div class="info">
+       <div data-i18n="usage_info">
+         <strong>Cách sử dụng:</strong><br>
+         1. Bôi đen văn bản trên trang web<br>
+         2. Icon tìm kiếm sẽ xuất hiện (góc phải dưới)<br>
+         3. Click vào icon để mở popup kết quả tìm kiếm
+       </div>
+     </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html> 

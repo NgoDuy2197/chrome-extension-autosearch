@@ -1,0 +1,54 @@
+{
+  "appName": {
+    "message": "Auto Image Search",
+    "description": "Tên ứng dụng"
+  },
+  "appDescription": {
+    "message": "Tìm kiếm hình ảnh từ văn bản được chọn",
+    "description": "Mô tả ứng dụng"
+  },
+  "contextMenuTitle": {
+    "message": "Tìm kiếm hình ảnh cho '%s'",
+    "description": "Tiêu đề context menu"
+  },
+  "popupTitle": {
+    "message": "Auto Image Search",
+    "description": "Tiêu đề popup"
+  },
+  "keywordLabel": {
+    "message": "Từ khóa đệm:",
+    "description": "Nhãn cho trường từ khóa"
+  },
+  "keywordPlaceholder": {
+    "message": "gameplay",
+    "description": "Placeholder cho trường từ khóa"
+  },
+  "keywordExample": {
+    "message": "Ví dụ: \"Zelda\" + \"gameplay\" = \"Zelda gameplay\"",
+    "description": "Ví dụ sử dụng từ khóa"
+  },
+  "languageLabel": {
+    "message": "Ngôn ngữ:",
+    "description": "Nhãn cho dropdown ngôn ngữ"
+  },
+  "vietnamese": {
+    "message": "Tiếng Việt",
+    "description": "Tùy chọn tiếng Việt"
+  },
+  "english": {
+    "message": "English",
+    "description": "Tùy chọn tiếng Anh"
+  },
+  "saveButton": {
+    "message": "Lưu cấu hình",
+    "description": "Nút lưu cấu hình"
+  },
+  "usageInfo": {
+    "message": "<strong>Cách sử dụng:</strong><br>1. Bôi đen văn bản trên trang web<br>2. Icon tìm kiếm sẽ xuất hiện (góc phải dưới)<br>3. Click vào icon để mở popup kết quả tìm kiếm",
+    "description": "Thông tin hướng dẫn sử dụng"
+  },
+  "settingsSaved": {
+    "message": "Cấu hình đã được lưu!",
+    "description": "Thông báo lưu cấu hình thành công"
+  }
+} 
