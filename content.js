@@ -4,27 +4,27 @@ let searchIcon = null;
 
 // Lắng nghe sự kiện chọn text
 document.addEventListener('mouseup', (event) => {
-  console.log('🔍 Auto Search: Mouse up event triggered');
+  // console.log('🔍 Auto Search: Mouse up event triggered');
   
   // Kiểm tra xem click có phải trên icon không
   if (event.target.closest('#auto-search-icon')) {
-    console.log('🔍 Auto Search: Click detected on icon, ignoring mouseup');
+    // console.log('🔍 Auto Search: Click detected on icon, ignoring mouseup');
     return;
   }
   
   const selection = window.getSelection();
   selectedText = selection.toString().trim();
-  console.log('🔍 Auto Search: Selected text:', selectedText);
+  // console.log('🔍 Auto Search: Selected text:', selectedText);
   
   // Xóa icon cũ nếu có
   removeSearchIcon();
   
   // Hiển thị icon tìm kiếm nếu có text được chọn
   if (selectedText && selectedText.length > 0) {
-    console.log('🔍 Auto Search: Showing search icon');
+    // console.log('🔍 Auto Search: Showing search icon');
     showSearchIcon();
   } else {
-    console.log('🔍 Auto Search: No text selected, hiding icon');
+    // console.log('🔍 Auto Search: No text selected, hiding icon');
   }
 });
 
@@ -42,7 +42,7 @@ function getSelectedText() {
 
 // Hiển thị icon tìm kiếm
 function showSearchIcon() {
-  console.log('🔍 Auto Search: Creating search icon...');
+  // console.log('🔍 Auto Search: Creating search icon...');
   // Xóa icon cũ nếu có
   removeSearchIcon();
   
@@ -134,9 +134,9 @@ function showSearchIcon() {
   searchIcon.addEventListener('click', (e) => {
     e.preventDefault();
     e.stopPropagation();
-    console.log('🔍 Auto Search: Icon clicked!');
+    // console.log('🔍 Auto Search: Icon clicked!');
     if (selectedText) {
-      console.log('🔍 Auto Search: Performing search for:', selectedText);
+      // console.log('🔍 Auto Search: Performing search for:', selectedText);
       performImageSearch(selectedText);
     }
   });
@@ -144,7 +144,7 @@ function showSearchIcon() {
   searchIcon.addEventListener('mousedown', (e) => {
     e.preventDefault();
     e.stopPropagation();
-    console.log('🔍 Auto Search: Icon mousedown!');
+    // console.log('🔍 Auto Search: Icon mousedown!');
   });
   
   // Thêm event listener trực tiếp vào SVG
@@ -153,9 +153,9 @@ function showSearchIcon() {
     svgElement.addEventListener('click', (e) => {
       e.preventDefault();
       e.stopPropagation();
-      console.log('🔍 Auto Search: SVG clicked!');
+      // console.log('🔍 Auto Search: SVG clicked!');
       if (selectedText) {
-        console.log('🔍 Auto Search: Performing search for:', selectedText);
+        // console.log('🔍 Auto Search: Performing search for:', selectedText);
         performImageSearch(selectedText);
       }
     });
@@ -163,14 +163,14 @@ function showSearchIcon() {
   
   // Thêm vào body
   document.body.appendChild(searchIcon);
-  console.log('🔍 Auto Search: Icon added to page at position:', iconPosition);
+  // console.log('🔍 Auto Search: Icon added to page at position:', iconPosition);
   
   // Hiển thị thông báo nhỏ
   // showNotification('🔍 Icon tìm kiếm đã xuất hiện! Click để mở Google Images + YouTube.', 'success');
   
   // Tự động ẩn sau 10 giây
   setTimeout(() => {
-    console.log('🔍 Auto Search: Auto-hiding icon after 10 seconds');
+    // console.log('🔍 Auto Search: Auto-hiding icon after 10 seconds');
     removeSearchIcon();
   }, 10000);
 }
@@ -185,16 +185,16 @@ function removeSearchIcon() {
 
 // Thực hiện tìm kiếm hình ảnh và video
 async function performImageSearch(text) {
-  console.log('🔍 Auto Search: Starting search for:', text);
+  // console.log('🔍 Auto Search: Starting search for:', text);
   if (!text || !text.trim()) {
-    console.log('🔍 Auto Search: No text provided, returning');
+    // console.log('🔍 Auto Search: No text provided, returning');
     return;
   }
   
   // Lấy cấu hình từ storage
   const config = await chrome.storage.sync.get(['keyword']);
   const keyword = config.keyword || 'gameplay';
-  console.log('🔍 Auto Search: Using keyword:', keyword);
+  // console.log('🔍 Auto Search: Using keyword:', keyword);
   
   // Tạo query tìm kiếm
   const searchQuery = keyword ? `${text} ${keyword}` : text;
@@ -204,11 +204,11 @@ async function performImageSearch(text) {
   const googleImagesUrl = `https://www.google.com/search?tbm=isch&q=${encodedQuery}`;
   const youtubeUrl = `https://www.youtube.com/results?search_query=${encodedQuery}`;
   
-  console.log('🔍 Auto Search: Google Images URL:', googleImagesUrl);
-  console.log('🔍 Auto Search: YouTube URL:', youtubeUrl);
+  // console.log('🔍 Auto Search: Google Images URL:', googleImagesUrl);
+  // console.log('🔍 Auto Search: YouTube URL:', youtubeUrl);
   
   // Gửi message đến background script để mở 2 tab
-  console.log('🔍 Auto Search: Sending message to background script');
+  // console.log('🔍 Auto Search: Sending message to background script');
   chrome.runtime.sendMessage({
     action: 'searchImages',
     text: text
